@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fitstatshub.com/sitemap.xml
+Host: fitstatshub.com
